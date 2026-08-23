@@ -1,5 +1,7 @@
 # Cyberbullying Detection: Zero-Shot LLM Labeling Experiments
 
+![Methodology](Methodology.png)
+
 This repository contains the complete experimental scripts, benchmark data, and results generated for the manuscript on applying Zero-Shot Large Language Models (LLMs) to Cyberbullying Detection.
 
 ## Directory Structure
